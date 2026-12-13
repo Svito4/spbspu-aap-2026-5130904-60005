@@ -23,6 +23,7 @@ namespace shcherbakov
     void move(const point_t & pos) noexcept override;
     void move(double dx, double dy) noexcept override;
     void scale(double k) override;
+    Shape * clone() const override;
 
   private:
     point_t * points_;

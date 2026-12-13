@@ -48,3 +48,8 @@ void shcherbakov::Diamond::scale(const double k)
   diag_x_ *= k;
   diag_y_ *= k;
 }
+
+shcherbakov::Shape * shcherbakov::Diamond::clone() const
+{
+  return new Diamond(*this);
+}
