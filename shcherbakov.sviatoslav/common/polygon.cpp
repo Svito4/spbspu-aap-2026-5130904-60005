@@ -160,6 +160,11 @@ void shcherbakov::Polygon::scale(const double k)
   }
 }
 
+shcherbakov::Shape * shcherbakov::Polygon::clone() const
+{
+  return new Polygon(*this);
+}
+
 double shcherbakov::Polygon::doubledArea(const point_t * const points, const std::size_t count) noexcept
 {
   if (count < 3)
