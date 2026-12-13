@@ -48,3 +48,8 @@ void shcherbakov::Rectangle::scale(const double k)
   width_ *= k;
   height_ *= k;
 }
+
+shcherbakov::Shape * shcherbakov::Rectangle::clone() const
+{
+  return new Rectangle(*this);
+}

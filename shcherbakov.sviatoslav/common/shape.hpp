@@ -15,6 +15,7 @@ namespace shcherbakov
     virtual void move(const point_t & pos) noexcept = 0;
     virtual void move(double dx, double dy) noexcept = 0;
     virtual void scale(double k) = 0;
+    virtual Shape * clone() const = 0;
   };
 }
 
